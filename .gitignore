@@ -1,0 +1,35 @@
+# Python
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Conda / venv
+.env
+.venv
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Data & outputs (optional: keep if small)
+outputs/runs/
+outputs/figures/
+data/processed/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# Data & outputs (do NOT commit)
+outputs/
+data/processed/
+data/splits/*.json
+
+
